@@ -7,6 +7,13 @@ git branch <branch name>
 # switch to the branch
 git switch <branch name>
 
+# delete the branch
+git branch -D <branch name>
+
+# after switching to main you should pull files
+git pull
+
+
 # Add changes to staging
 git add .
 
