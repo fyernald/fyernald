@@ -1,6 +1,12 @@
 # Clonning repo 
 git clone <link of repo>
 
+# add new branch
+git branch <branch name>
+
+# switch to the branch
+git switch <branch name>
+
 # Add changes to staging
 git add .
 
