@@ -1,0 +1,24 @@
+# Clonning repo 
+git clone <link of repo>
+
+# Add changes to staging
+git add .
+
+# Check the staging, shows the different or modified folder/files in green
+git status 
+
+
+# Commit to files/folders
+git commit -m "add new file"
+
+#
+git push -u origin main
+git push
+
+
+
+
+
+# not important
+git diff -> difference between repo and your local files
+
